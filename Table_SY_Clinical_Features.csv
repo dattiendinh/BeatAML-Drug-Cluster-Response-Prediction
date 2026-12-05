@@ -1,0 +1,23 @@
+Feature_Type,Feature_Name,Description
+Mutation,FLT3-ITD,Binary mutation status (0/1)
+Mutation,NPM1,Binary mutation status (0/1)
+Mutation,DNMT3A,Binary mutation status (0/1)
+Mutation,IDH1,Binary mutation status (0/1)
+Mutation,IDH2,Binary mutation status (0/1)
+Mutation,TET2,Binary mutation status (0/1)
+Mutation,ASXL1,Binary mutation status (0/1)
+Mutation,RUNX1,Binary mutation status (0/1)
+Mutation,TP53,Binary mutation status (0/1)
+Mutation,CEBPA,Binary mutation status (0/1)
+Clinical,Sex_Female,Binary status (0/1)
+Clinical,Specimen_PB,Binary status (0/1)
+Clinical,Age,Continuous (raw or log-transformed)
+Clinical,Blast_BM,Continuous (raw or log-transformed)
+Clinical,Blast_PB,Continuous (raw or log-transformed)
+Clinical,Hemoglobin,Continuous (raw or log-transformed)
+Clinical,WBC_Count,Continuous (raw or log-transformed)
+Clinical,Platelet_Count,Continuous (raw or log-transformed)
+Clinical,LDH,Continuous (raw or log-transformed)
+Clinical,Albumin,Continuous (raw or log-transformed)
+Interaction,FLT3-ITD * NPM1,Product term of two binary mutations
+Interaction,DNMT3A * NPM1,Product term of two binary mutations
