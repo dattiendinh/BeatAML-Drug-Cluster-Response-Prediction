@@ -1,0 +1,10 @@
+Step,N,Note
+Total BeatAML cumulative cohort,805,Cumulative cohort (942 specimens)
+Specimens with drug-response data,528,Unique specimens with any drug-response data
+Passed missingness filter (>20% missing AUC),392,After excluding patients with >20% missing AUC
+Paired RNA-seq available (final cohort),262,Patients with both drug-response and RNA-seq
+Initial drugs in BeatAML panel,122,From Table S10-Drug Responses
+Drugs after >50% missing-AUC filter,107,After excluding drugs with >50% missing AUC in training set
+Drugs with ChEMBL-annotated targets,85,Drugs with at least one specific ChEMBL target
+Drugs retained after cluster refinement,76,After LOO correlation refinement 
+Final functional groups (clusters),22,K = 22 with size cap of 4
