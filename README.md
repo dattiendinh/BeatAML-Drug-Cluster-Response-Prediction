@@ -1,2 +1,2 @@
 # BeatAML-Drug-Cluster-Response-Prediction-
-A computational framework for predicting ex vivo drug-group responses in AML. Groups drugs by response and target similarity, then uses an ensemble (Elastic Net + XGBoost + RF) on transcriptomic/clinical data. Includes SHAP, PPI, GSEA, and stability validation.
+AML drug-group response prediction pipeline. Groups drugs by phenotype and target similarity, trains ensemble models on transcriptomic and clinical data, and identifies key genes and pathways linked to drug sensitivity.
